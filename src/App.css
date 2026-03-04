@@ -1,0 +1,122 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f6f1fa;
+}
+
+.loginContainer {
+  padding: 80px 40px;
+  background-color: #d8c0ee;
+  border-radius: 7px;
+}
+
+.loginHeading {
+  font-size: 28px;
+  color: #48107c;
+  text-align: center;
+}
+
+.loginError {
+  color: #de0303;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.loginForm {
+  margin-top: 40px;
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.usernameField,
+.passwordField {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.usernameLabel,
+.passwordLabel {
+  font-size: 18px;
+  font-weight: bold;
+  color: #5e199e;
+}
+
+.usernameInput,
+.passwordInput {
+  height: 40px;
+  padding: 1px 5px;
+  border: none;
+  font-size: 16px;
+  color: #410f71;
+  border-radius: 4px;
+  outline: none;
+}
+
+.usernameInput:focus,
+.passwordInput:focus {
+  border: 1px solid #50108d;
+}
+
+.loginBtn {
+  margin-top: 30px;
+  height: 50px;
+  background-color: #9253ce;
+  color: #ffffff;
+  font-size: 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+}
+
+.loginBtn:hover {
+  background-color: #7433b0;
+  color: #ffffff;
+}
+
+.errorContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f6f1fa;
+}
+
+.errorHeading {
+  color: #531785;
+  font-size: 30px;
+}
+
+.errorContent {
+  margin-top: 20px;
+  text-align: center;
+  color: #6d11b9;
+  font-size: 18px;
+}
+
+.welcomeContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f6f1fa;
+}
+
+.welcomeHeading {
+  color: #57138f;
+  font-size: 40px;
+}
+
+.welcomeContent {
+  margin-top: 20px;
+  text-align: center;
+  color: #6c13b5;
+  font-size: 24px;
+}
